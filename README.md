@@ -110,3 +110,4 @@ Copy code
 ---
 
 Would you like me to also create a **schematic diagram (Fritzing)** for the README so others can easily replicate your wiring setup?# audrino-radar-project-using-proximity-sensor
+# audrino-radar-project-using-proximity-sensor
